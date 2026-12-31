@@ -4,6 +4,17 @@ An original Android media-player app (package `com.samosa.player`). No paywalls,
 no ad SDKs, no copied assets — every feature is implemented from open-source
 libraries and Android platform APIs.
 
+## Download
+
+**[Download the latest APK →](https://github.com/sanjay102432/samosaplayer/releases/latest)**
+
+- Latest release: **v1.0.2** (versionCode 3), Android 8.0+ (API 26), `arm64-v8a` and `x86_64`.
+- File: `SamosaPlayer-v1.0.2.apk` (~156 MB). Signed with the project's release key (APK Signature Scheme v2/v3).
+- Install: open the APK on your device and allow installs from unknown sources when prompted.
+
+The APK is attached to the GitHub Release rather than committed to the repository
+because it is larger than GitHub's 100 MB file limit.
+
 ## Features in this build
 
 | Area | What it does |
@@ -73,6 +84,17 @@ app\build\outputs\apk\debug\app-debug.apk
 
 The debug APK is signed with the standard debug keystore, so it can be sideloaded
 directly. The device must allow USB/unknown-source installs.
+
+For a release build:
+
+```powershell
+.\gradlew.bat assembleRelease --offline
+```
+
+This produces an unsigned `app\build\outputs\apk\release\app-release-unsigned.apk`.
+The published release APK is zipaligned and signed with `apksigner` using the
+project's release keystore (kept outside the repository — the keystore and its
+passwords are never committed; see `.gitignore`).
 
 ## Project layout
 
