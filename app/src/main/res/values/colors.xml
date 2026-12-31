@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Design tokens · Light theme -->
+    <color name="color_primary">#2563EB</color>
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="color_primary_container">#E8F0FF</color>
+    <color name="color_on_primary_container">#1E40AF</color>
+    <color name="color_background">#F8FAFC</color>
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_surface_variant">#F1F5F9</color>
+    <color name="color_on_surface">#0F172A</color>
+    <color name="color_on_surface_variant">#64748B</color>
+    <color name="color_outline">#E2E8F0</color>
+    <color name="color_outline_variant">#EEF2F6</color>
+    <color name="color_selected">#E8F0FF</color>
+    <color name="color_success">#15803D</color>
+    <color name="color_on_success">#FFFFFF</color>
+    <color name="color_error">#DC2626</color>
+    <color name="color_on_error">#FFFFFF</color>
+    <color name="color_error_container">#FEE2E2</color>
+    <color name="color_warning">#D97706</color>
+    <color name="color_on_surface_variant_soft">#94A3B8</color>
+    <color name="color_scrim">#99000000</color>
+    <color name="color_scrim_strong">#CC000000</color>
+
+    <!-- Legacy aliases kept so existing screens pick up the new tokens -->
+    <color name="bg">@color/color_background</color>
+    <color name="surface">@color/color_surface</color>
+    <color name="surface_high">@color/color_surface_variant</color>
+    <color name="surface_higher">@color/color_surface_variant</color>
+    <color name="stroke">@color/color_outline</color>
+    <color name="text_primary">@color/color_on_surface</color>
+    <color name="text_secondary">@color/color_on_surface_variant</color>
+    <color name="text_tertiary">@color/color_on_surface_variant</color>
+
+    <color name="brand">@color/color_primary</color>
+    <color name="brand_dark">@color/color_primary</color>
+    <color name="brand_container">@color/color_primary_container</color>
+    <color name="on_brand_container">@color/color_on_primary_container</color>
+    <color name="brand_soft">@color/color_selected</color>
+
+    <color name="danger">@color/color_error</color>
+    <color name="danger_container">@color/color_error_container</color>
+    <color name="warning">@color/color_warning</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="transparent">#00000000</color>
+
+    <color name="light_bg">@color/color_background</color>
+    <color name="light_surface">@color/color_surface</color>
+    <color name="light_surface_high">@color/color_surface_variant</color>
+    <color name="light_stroke">@color/color_outline</color>
+    <color name="light_text_primary">@color/color_on_surface</color>
+    <color name="light_text_secondary">@color/color_on_surface_variant</color>
+
+    <color name="scrim">@color/color_scrim</color>
+    <color name="player_scrim_top">#99000000</color>
+    <color name="player_scrim_bottom">#CC000000</color>
+    <color name="player_accent">#8AB4FF</color>
+    <color name="chip_dark">@color/color_surface_variant</color>
+    <color name="chip_dark_selected">@color/color_selected</color>
+    <color name="badge_bg">#B3000000</color>
+</resources>

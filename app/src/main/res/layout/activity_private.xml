@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?android:attr/colorBackground"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:navigationIconTint="?attr/colorOnSurface"
+        app:title="@string/private_videos"
+        app:titleTextColor="?attr/colorOnSurface" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/lock_container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp">
+
+            <Space
+                android:layout_width="1dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <ImageView
+                android:id="@+id/fingerprint"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:alpha="0.55"
+                android:contentDescription="@string/biometric_unlock"
+                android:src="@drawable/ic_fingerprint"
+                app:tint="?attr/colorOnSurfaceVariant" />
+
+            <TextView
+                android:id="@+id/lock_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="26dp"
+                android:text="@string/enter_pin"
+                android:textAppearance="?attr/textAppearanceHeadlineSmall"
+                android:textColor="?attr/colorOnSurface" />
+
+            <LinearLayout
+                android:id="@+id/dots"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="26dp"
+                android:orientation="horizontal">
+
+                <View
+                    android:id="@+id/dot1"
+                    android:layout_width="12dp"
+                    android:layout_height="12dp"
+                    android:layout_margin="7dp"
+                    android:background="@drawable/bg_dot_empty" />
+
+                <View
+                    android:id="@+id/dot2"
+                    android:layout_width="12dp"
+                    android:layout_height="12dp"
+                    android:layout_margin="7dp"
+                    android:background="@drawable/bg_dot_empty" />
+
+                <View
+                    android:id="@+id/dot3"
+                    android:layout_width="12dp"
+                    android:layout_height="12dp"
+                    android:layout_margin="7dp"
+                    android:background="@drawable/bg_dot_empty" />
+
+                <View
+                    android:id="@+id/dot4"
+                    android:layout_width="12dp"
+                    android:layout_height="12dp"
+                    android:layout_margin="7dp"
+                    android:background="@drawable/bg_dot_empty" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/pin_error"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:textColor="@color/danger"
+                android:textSize="13sp"
+                android:visibility="gone" />
+
+            <Space
+                android:layout_width="1dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <GridLayout
+                android:id="@+id/keypad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="18dp"
+                android:columnCount="3"
+                android:rowCount="4">
+
+                <TextView
+                    android:id="@+id/key_1"
+                    style="@style/Widget.Samosa.Keypad"
+                    android:text="1" />
+
+                <TextView
+                    android:id="@+id/key_2"
+                    style="@style/Widget.Samosa.Keypad"
+                    android:text="2" />
+
+                <TextView
+                    android:id="@+id/key_3"
+                    style="@style/Widget.Samosa.Keypad"
+                    android:text="3" />
+
+                <TextView
+                    android:id="@+id/key_4"
+                    style="@style/Widget.Samosa.Keypad"
+                    android:text="4" />
+
+                <TextView
+                    android:id="@+id/key_5"
+                    style="@style/Widget.Samosa.Keypad"
+                    android:text="5" />
+
+                <TextView
+                    android:id="@+id/key_6"
+                    style="@style/Widget.Samosa.Keypad"
+                    android:text="6" />
+
+                <TextView
+                    android:id="@+id/key_7"
+                    style="@style/Widget.Samosa.Keypad"
+                    android:text="7" />
+
+                <TextView
+                    android:id="@+id/key_8"
+                    style="@style/Widget.Samosa.Keypad"
+                    android:text="8" />
+
+                <TextView
+                    android:id="@+id/key_9"
+                    style="@style/Widget.Samosa.Keypad"
+                    android:text="9" />
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="72dp"
+                    android:layout_columnWeight="1" />
+
+                <TextView
+                    android:id="@+id/key_0"
+                    style="@style/Widget.Samosa.Keypad"
+                    android:text="0" />
+
+                <ImageButton
+                    android:id="@+id/key_backspace"
+                    android:layout_width="0dp"
+                    android:layout_height="72dp"
+                    android:layout_columnWeight="1"
+                    android:background="@drawable/bg_keypad_key"
+                    android:contentDescription="@string/clear"
+                    android:scaleType="center"
+                    android:src="@drawable/ic_backspace"
+                    app:tint="?attr/colorOnSurface" />
+
+            </GridLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/vault_container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="16dp"
+                android:paddingTop="4dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="4dp">
+
+                <TextView
+                    android:id="@+id/vault_count"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textAppearance="?attr/textAppearanceBodyMedium"
+                    android:textColor="?attr/colorOnSurfaceVariant" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/add_videos"
+                    style="@style/Widget.Material3.Button.TonalButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/add_videos" />
+
+                <ImageButton
+                    android:id="@+id/lock_now"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/lock_now"
+                    android:src="@drawable/ic_lock"
+                    app:tint="?attr/colorOnSurfaceVariant" />
+
+            </LinearLayout>
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/vault_recycler"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:clipToPadding="false"
+                    android:paddingBottom="16dp" />
+
+                <TextView
+                    android:id="@+id/vault_empty"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:gravity="center"
+                    android:padding="24dp"
+                    android:text="@string/empty_private"
+                    android:textAppearance="?attr/textAppearanceBodyLarge"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:visibility="gone" />
+
+            </FrameLayout>
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+</LinearLayout>

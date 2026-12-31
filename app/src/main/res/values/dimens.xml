@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_md">16dp</dimen>
+    <dimen name="space_lg">24dp</dimen>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="touch_target">48dp</dimen>
+    <dimen name="app_bar_height">64dp</dimen>
+    <dimen name="tabs_height">48dp</dimen>
+    <dimen name="bottom_nav_height">72dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="fab_size">56dp</dimen>
+    <dimen name="card_radius">12dp</dimen>
+    <dimen name="button_radius">10dp</dimen>
+    <dimen name="icon_size">24dp</dimen>
+    <dimen name="divider_height">1dp</dimen>
+</resources>

@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base theme shared by light and dark configurations -->
+    <style name="Theme.SamosaPlayer.Base" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorOnPrimary">@color/color_on_primary</item>
+        <item name="colorPrimaryContainer">@color/color_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/color_on_primary_container</item>
+        <item name="colorPrimaryInverse">@color/color_on_primary</item>
+        <item name="colorSecondary">@color/color_primary</item>
+        <item name="colorOnSecondary">@color/color_on_primary</item>
+        <item name="colorSecondaryContainer">@color/color_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/color_on_primary_container</item>
+        <item name="colorTertiary">@color/color_primary</item>
+        <item name="colorOnTertiary">@color/color_on_primary</item>
+        <item name="colorTertiaryContainer">@color/color_primary_container</item>
+        <item name="colorOnTertiaryContainer">@color/color_on_primary_container</item>
+        <item name="colorSurface">@color/color_surface</item>
+        <item name="colorOnSurface">@color/color_on_surface</item>
+        <item name="colorSurfaceVariant">@color/color_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/color_on_surface_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/color_surface</item>
+        <item name="colorSurfaceContainerLow">@color/color_surface</item>
+        <item name="colorSurfaceContainer">@color/color_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/color_surface</item>
+        <item name="colorSurfaceContainerHighest">@color/color_surface_variant</item>
+        <item name="colorSurfaceBright">@color/color_surface</item>
+        <item name="colorSurfaceDim">@color/color_background</item>
+        <item name="colorSurfaceInverse">@color/color_on_surface</item>
+        <item name="colorOnSurfaceInverse">@color/color_surface</item>
+        <item name="colorOutline">@color/color_outline</item>
+        <item name="colorOutlineVariant">@color/color_outline_variant</item>
+        <item name="colorError">@color/color_error</item>
+        <item name="colorOnError">@color/color_on_error</item>
+        <item name="colorErrorContainer">@color/color_error_container</item>
+        <item name="colorOnErrorContainer">@color/color_error</item>
+        <item name="colorControlActivated">@color/color_primary</item>
+        <item name="colorControlNormal">@color/color_on_surface_variant</item>
+        <item name="colorControlHighlight">@color/color_selected</item>
+        <item name="android:colorBackground">@color/color_background</item>
+        <item name="android:windowBackground">@color/color_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:textColorPrimary">@color/color_on_surface</item>
+        <item name="android:textColorSecondary">@color/color_on_surface_variant</item>
+        <item name="android:textColorHint">@color/color_on_surface_variant</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Samosa.Dialog</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Samosa.BottomSheet</item>
+    </style>
+
+    <style name="Theme.SamosaPlayer" parent="Theme.SamosaPlayer.Base">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="q">false</item>
+        <item name="android:enforceStatusBarContrast" tools:targetApi="q">false</item>
+    </style>
+
+    <style name="Theme.SamosaPlayer.Light" parent="Theme.SamosaPlayer" />
+
+    <!-- Accent palette overlays applied at runtime by ThemeManager -->
+    <style name="ThemeOverlay.Samosa.Accent.Green" parent="">
+        <item name="colorPrimary">#2ECC71</item>
+        <item name="colorSecondary">#2ECC71</item>
+        <item name="colorTertiary">#2ECC71</item>
+        <item name="colorControlActivated">#2ECC71</item>
+    </style>
+    <style name="ThemeOverlay.Samosa.Accent.Purple" parent="">
+        <item name="colorPrimary">#B56CFF</item>
+        <item name="colorSecondary">#B56CFF</item>
+        <item name="colorTertiary">#B56CFF</item>
+        <item name="colorControlActivated">#B56CFF</item>
+    </style>
+    <style name="ThemeOverlay.Samosa.Accent.Teal" parent="">
+        <item name="colorPrimary">#1FD1C4</item>
+        <item name="colorSecondary">#1FD1C4</item>
+        <item name="colorTertiary">#1FD1C4</item>
+        <item name="colorControlActivated">#1FD1C4</item>
+    </style>
+    <style name="ThemeOverlay.Samosa.Accent.Pink" parent="">
+        <item name="colorPrimary">#FF4F9A</item>
+        <item name="colorSecondary">#FF4F9A</item>
+        <item name="colorTertiary">#FF4F9A</item>
+        <item name="colorControlActivated">#FF4F9A</item>
+    </style>
+    <style name="ThemeOverlay.Samosa.Accent.Orange" parent="">
+        <item name="colorPrimary">#FF8A3D</item>
+        <item name="colorSecondary">#FF8A3D</item>
+        <item name="colorTertiary">#FF8A3D</item>
+        <item name="colorControlActivated">#FF8A3D</item>
+    </style>
+    <style name="ThemeOverlay.Samosa.Accent.Blue" parent="">
+        <item name="colorPrimary">#4EA1FF</item>
+        <item name="colorSecondary">#4EA1FF</item>
+        <item name="colorTertiary">#4EA1FF</item>
+        <item name="colorControlActivated">#4EA1FF</item>
+    </style>
+    <style name="ThemeOverlay.Samosa.Accent.Classic" parent="">
+        <item name="colorPrimary">#2563EB</item>
+        <item name="colorSecondary">#2563EB</item>
+        <item name="colorTertiary">#2563EB</item>
+        <item name="colorControlActivated">#2563EB</item>
+    </style>
+    <style name="ThemeOverlay.Samosa.Accent.Ocean" parent="">
+        <item name="colorPrimary">#0EA5E9</item>
+        <item name="colorSecondary">#0EA5E9</item>
+        <item name="colorTertiary">#0EA5E9</item>
+        <item name="colorControlActivated">#0EA5E9</item>
+    </style>
+    <style name="ThemeOverlay.Samosa.Accent.Forest" parent="">
+        <item name="colorPrimary">#22C55E</item>
+        <item name="colorSecondary">#22C55E</item>
+        <item name="colorTertiary">#22C55E</item>
+        <item name="colorControlActivated">#22C55E</item>
+    </style>
+    <style name="ThemeOverlay.Samosa.Accent.Sunset" parent="">
+        <item name="colorPrimary">#F97316</item>
+        <item name="colorSecondary">#F97316</item>
+        <item name="colorTertiary">#F97316</item>
+        <item name="colorControlActivated">#F97316</item>
+    </style>
+    <style name="ThemeOverlay.Samosa.Accent.Rose" parent="">
+        <item name="colorPrimary">#F43F5E</item>
+        <item name="colorSecondary">#F43F5E</item>
+        <item name="colorTertiary">#F43F5E</item>
+        <item name="colorControlActivated">#F43F5E</item>
+    </style>
+    <style name="ThemeOverlay.Samosa.Accent.Mono" parent="">
+        <item name="colorPrimary">#9CA3AF</item>
+        <item name="colorSecondary">#9CA3AF</item>
+        <item name="colorTertiary">#9CA3AF</item>
+        <item name="colorControlActivated">#9CA3AF</item>
+    </style>
+    <style name="ThemeOverlay.Samosa.Accent.Violet" parent="">
+        <item name="colorPrimary">#8B5CF6</item>
+        <item name="colorSecondary">#8B5CF6</item>
+        <item name="colorTertiary">#8B5CF6</item>
+        <item name="colorControlActivated">#8B5CF6</item>
+    </style>
+
+    <style name="Theme.SamosaPlayer.Player" parent="Theme.SamosaPlayer">
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:navigationBarColor">@color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="ThemeOverlay.Samosa.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorSurface">@color/color_surface</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.Samosa.DialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.Samosa.DialogButton</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.Samosa.DialogButton</item>
+    </style>
+
+    <style name="Widget.Samosa.DialogButton" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/color_primary</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="ThemeOverlay.Samosa.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.Samosa.BottomSheet</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="colorPrimary">@color/color_primary</item>
+    </style>
+
+    <style name="Widget.Samosa.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/color_surface</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Samosa.Sheet</item>
+    </style>
+
+    <style name="ShapeAppearance.Samosa.Sheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">20dp</item>
+        <item name="cornerSizeTopRight">20dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <style name="Animation.Samosa.Window" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/anim_none</item>
+    </style>
+
+    <!-- Typography -->
+    <style name="TextAppearance.Samosa.ScreenTitle" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textSize">24sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/color_on_surface</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.Samosa.Section" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/color_on_surface</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.Samosa.Subtitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/color_on_surface</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.Samosa.Filename" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/color_on_surface</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.Samosa.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/color_on_surface</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.Samosa.Body.Secondary" parent="TextAppearance.Samosa.Body">
+        <item name="android:textColor">@color/color_on_surface_variant</item>
+    </style>
+
+    <style name="TextAppearance.Samosa.Button" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.Samosa.Metadata" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/color_on_surface_variant</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.Samosa.NavLabel" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.Samosa.Overline" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/color_primary</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+
+    <!-- Shape -->
+    <style name="ShapeAppearance.Samosa.Thumb" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Samosa.ThumbLarge" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Samosa.Card" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Samosa.Button" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10dp</item>
+    </style>
+
+    <!-- Buttons -->
+    <style name="Widget.Samosa.Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:minHeight">48dp</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">10dp</item>
+        <item name="iconSize">18dp</item>
+        <item name="iconPadding">8dp</item>
+        <item name="iconTint">@color/color_on_primary</item>
+        <item name="backgroundTint">@color/color_primary</item>
+        <item name="android:textColor">@color/color_on_primary</item>
+    </style>
+
+    <style name="Widget.Samosa.Button.Tonal" parent="Widget.Samosa.Button.Primary">
+        <item name="backgroundTint">@color/color_primary_container</item>
+        <item name="android:textColor">@color/color_on_primary_container</item>
+        <item name="iconTint">@color/color_on_primary_container</item>
+    </style>
+
+    <style name="Widget.Samosa.Button.Outlined" parent="Widget.Samosa.Button.Primary">
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="android:textColor">@color/color_primary</item>
+        <item name="iconTint">@color/color_primary</item>
+        <item name="strokeColor">@color/color_outline</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.Samosa.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minHeight">48dp</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textColor">@color/color_primary</item>
+        <item name="iconTint">@color/color_primary</item>
+        <item name="iconSize">18dp</item>
+        <item name="cornerRadius">10dp</item>
+    </style>
+
+    <style name="Widget.Samosa.IconButton" parent="">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+
+    <style name="Widget.Samosa.Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/color_surface</item>
+        <item name="strokeColor">@color/color_outline</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="rippleColor">@color/color_selected</item>
+    </style>
+
+    <style name="Widget.Samosa.Tabs" parent="">
+        <item name="tabIndicatorColor">@color/color_primary</item>
+        <item name="tabSelectedTextColor">@color/color_primary</item>
+        <item name="tabTextColor">@color/color_on_surface_variant</item>
+        <item name="tabIndicatorFullWidth">false</item>
+        <item name="tabIndicatorHeight">2dp</item>
+        <item name="tabRippleColor">@color/color_selected</item>
+        <item name="tabTextAppearance">@style/TextAppearance.Samosa.Tab</item>
+        <item name="tabGravity">fill</item>
+        <item name="tabMode">fixed</item>
+    </style>
+
+    <style name="TextAppearance.Samosa.Tab" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="textAllCaps">false</item>
+    </style>
+
+    <!-- Legacy styles kept for secondary screens -->
+    <style name="Widget.Samosa.Keypad" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/bg_keypad_key</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="Widget.Samosa.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_bg_selector</item>
+        <item name="android:textColor">@color/chip_text_selector</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipMinHeight">40dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <style name="Widget.Samosa.Chip.Selected" parent="Widget.Samosa.Chip">
+        <item name="chipBackgroundColor">@color/chip_bg_selector</item>
+        <item name="android:textColor">@color/chip_text_selector</item>
+    </style>
+
+    <style name="Widget.Samosa.Button" parent="Widget.Samosa.Button.Primary" />
+
+    <style name="Widget.Samosa.OptionCell" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+    </style>
+
+    <style name="Widget.Samosa.OptionCell.Icon" parent="">
+        <item name="android:layout_width">42dp</item>
+        <item name="android:layout_height">42dp</item>
+        <item name="android:padding">9dp</item>
+        <item name="android:background">@drawable/bg_quick_outline</item>
+        <item name="android:tint">@color/white</item>
+    </style>
+
+    <style name="Widget.Samosa.OptionCell.Label" parent="">
+        <item name="android:layout_width">82dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">5dp</item>
+        <item name="android:maxLines">2</item>
+        <item name="android:gravity">center</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+
+    <style name="Widget.Samosa.RepeatButton" parent="">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:layout_marginEnd">10dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:background">@drawable/bg_repeat_unselected</item>
+        <item name="android:tint">@color/white</item>
+    </style>
+
+</resources>

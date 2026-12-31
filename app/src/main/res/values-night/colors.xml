@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Design tokens · Dark theme -->
+    <color name="color_primary">#7CA5FF</color>
+    <color name="color_on_primary">#0F1115</color>
+    <color name="color_primary_container">#1E304D</color>
+    <color name="color_on_primary_container">#DCE8FF</color>
+    <color name="color_background">#0F1115</color>
+    <color name="color_surface">#181C23</color>
+    <color name="color_surface_variant">#212733</color>
+    <color name="color_on_surface">#F1F5F9</color>
+    <color name="color_on_surface_variant">#94A3B8</color>
+    <color name="color_outline">#2D333D</color>
+    <color name="color_outline_variant">#232A33</color>
+    <color name="color_selected">#1E304D</color>
+    <color name="color_success">#4ADE80</color>
+    <color name="color_on_success">#052E16</color>
+    <color name="color_error">#F87171</color>
+    <color name="color_on_error">#2A0A0A</color>
+    <color name="color_error_container">#3A1717</color>
+    <color name="color_warning">#FBBF24</color>
+    <color name="color_on_surface_variant_soft">#64748B</color>
+    <color name="color_scrim">#B3000000</color>
+    <color name="color_scrim_strong">#E6000000</color>
+</resources>
